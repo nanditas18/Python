@@ -9,5 +9,6 @@ A collection of Python programs written to practice core concepts and problem-so
 | 3 | WAP to print the pattern | [`03_pattern.py`](03_pattern.py) |
 | 4 | WAP to demonstrate use of break,pass and continue in a while loop | [`04_loop.py`](04_loop.py) |
 | 5 | WAP to calculate the electricity bill | [`05_bill.py`](05_bill.py) |
+| 6 | WAP to count the number of even and odd numbers | [`06_even_odd.py`](06_even_odd.py) |
 
 
