@@ -1,7 +1,5 @@
 A collection of Python programs written to practice core concepts and problem-solving.
 
-## Questions
-
 | # | Question | File |
 |---|---|---|
 | 1 | WAP to demonstrate the if,elif,else loop | [`01_if_elif_else.py`](01_if_elif_else.py) |
