@@ -10,5 +10,5 @@ A collection of Python programs written to practice core concepts and problem-so
 | 4 | WAP to demonstrate use of break,pass and continue in a while loop | [`04_loop.py`](04_loop.py) |
 | 5 | WAP to calculate the electricity bill | [`05_bill.py`](05_bill.py) |
 | 6 | WAP to count the number of even and odd numbers | [`06_even_odd.py`](06_even_odd.py) |
-
+| 7 | WAP to check the password | [`07_password_check.py`](07_password_check.py) |
 
