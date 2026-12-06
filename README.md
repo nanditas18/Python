@@ -11,6 +11,7 @@ A collection of Python programs written to practice core concepts and problem-so
 | 7 | WAP to check the password | [`07_password_check.py`](07_password_check.py) |
 | 8 | Operations on strings | [`08_string.py`](08_string.py) |
 | 9 | Create a list and print the sum of even numbers | [`09_list.py`](09_list.py) |
+| 10 | WAP to perform tuple slicing | [`10_tuple_slicing.py`](10_tuple_slicing.py) |
 
 
 
